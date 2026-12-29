@@ -94,6 +94,7 @@ section {
     width: 100%;
     min-height: 100vh;
     min-height: 100svh; 
+    height: auto;
 
     padding: 45px 20px;
 
@@ -101,7 +102,7 @@ section {
     justify-content: center;
     align-items: center;
 
-    overflow: hidden;
+    overflow: visible;
 
     background-color: #111111;
     color: white;
