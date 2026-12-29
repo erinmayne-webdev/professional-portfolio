@@ -336,6 +336,9 @@ section {
 .landing-footer a:hover {
     color: #ffffff;
 }
+.landing-footer p {
+    color: #ffffff;
+}
 /* Keyboard accessibility */
 .landing-page a:focus-visible {
     outline: 3px solid #20B2AA;
