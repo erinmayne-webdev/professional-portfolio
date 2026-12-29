@@ -274,8 +274,9 @@ section {
 }
 
 .primary-button {
-    background-color: lightseagreen;
+    background-color: 1px solid lightseagreen;
     color: #ffffff;
+    
 }
 
 .primary-button:hover {
