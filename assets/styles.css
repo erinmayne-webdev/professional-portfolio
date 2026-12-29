@@ -337,7 +337,7 @@ section {
 .landing-footer a:hover {
     border: 1px solid lightseagreen;
     background-color: #lightseagreen;
-    box-shadow: 0 4px 15px rgba(32, 178, 170, 0.3);
+    color: #ffffff;
 }
 .landing-footer p {
     color: #ffffff;
