@@ -115,17 +115,20 @@ section {
     color: white;
 }
 /* Landing Page Dividers */
-.landing-divider {
+.landing-introduction .landing-divider {
+    display: block;
     width: 65%;
     max-width: 400px;
-    height: 1px;
+    height: 2px;
+    min-height: 2px;
 
-    margin: 22px auto;
+    margin: 25px auto;
+    padding: 0;
 
-    border: none;
-    background: linear-gradient(to right, transparent, #20B2AA, transparent);
+    border: 0;
+    background-color: #20B2AA;
 
-    opacity: 0.85%;
+    opacity: 1;
 }
 
 /* Vanta.js Background */
