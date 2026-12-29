@@ -328,6 +328,7 @@ section {
     margin-top: 40px;
 }
 .landing-footer a {
+    background-color: 1px solid lightseagreen;
     color: #ffffff;
     font-size: 14px;
     font-weight: bold;
