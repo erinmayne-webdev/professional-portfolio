@@ -337,6 +337,8 @@ section {
     border: 1px solid lightseagreen;
     border-radius: 8px;
     background-color: lightseagreen;
+    
+    padding: 11px 16px;
     color: #ffffff;
 }
 .landing-footer p {
