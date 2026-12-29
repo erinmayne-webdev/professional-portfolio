@@ -274,7 +274,7 @@ section {
 }
 
 .primary-button {
-    background-color: #0077b5;
+    background-color: lightseagreen;
     color: #ffffff;
 }
 
@@ -284,13 +284,13 @@ section {
 }
 
 .secondary-button {
-    border: 1px soloid #20B2AA;
+    border: 1px solid lightseagreen;
     color: #ffffff;
     background-color: rgba(0, 0, 0, 0.15);
 }
 
 .secondary-button:hover {
-    background-color: #20B2AA;
+    background-color: lightseagreen;
     color: #111111;
 }
 /* Technical Focus */
