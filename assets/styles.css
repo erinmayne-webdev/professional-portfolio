@@ -641,7 +641,7 @@ footer {
     display: flex;
     justify-content: flex-start;
     margin-top: 10px;
-    padding: 0;
+    padding: 10;
 }
 .resume-button {
     display: inline-block;
