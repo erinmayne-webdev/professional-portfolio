@@ -282,6 +282,7 @@ section {
 .primary-button:hover {
     background-color: lightseagreen;
     box-shadow: 0 4px 15px rgba(32, 178, 170, 0.3);
+    color: #111111;
 }
 
 .secondary-button {
