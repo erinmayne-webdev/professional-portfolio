@@ -598,9 +598,9 @@ footer {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
-    gap: 30px;
+    gap: 20px;
     width: 100%;
-    margin: 0 0 20px;
+    margin: 0 0 10px;
 }
 /* Introduction text */
 .about-intro-text {
@@ -633,7 +633,7 @@ footer {
 .about-intro-text p, .about-details p {
     line-height: 1.8;
     margin-top: 0;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     padding: 0;
 }
 /* Resume button */
